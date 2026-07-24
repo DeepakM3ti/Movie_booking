@@ -1,0 +1,98 @@
+=========================================
+        MOVIE TICKET BOOKING SYSTEM
+=========================================
+
+1. Book Ticket
+2. Show Available Seats
+3. Cancel Ticket
+4. Exit
+
+Enter Your Choice: 1
+
+Enter Customer Name : Deepu
+Enter Mobile Number : 9876543210
+
+========== SELECT THEATRE ==========
+1. PVR Cinemas
+2. INOX
+3. Cinepolis
+
+Enter Theatre Number : 1
+
+========== SELECT MOVIE ==========
+1. Leo
+2. Jailer
+3. Vikram
+4. Coolie
+
+Enter Movie Number : 2
+
+========== SHOW TIMINGS ==========
+1. 10:00 AM
+2. 1:30 PM
+3. 5:00 PM
+4. 9:00 PM
+
+Enter Show Time : 3
+
+========== AVAILABLE SEATS ==========
+
+          SCREEN
+
+    1  2  3  4  5  6  7  8  9 10
+
+1   O  O  O  O  O  O  O  O  O  O
+2   O  O  O  O  O  O  O  O  O  O
+3   O  O  O  O  O  O  O  O  O  O
+4   O  O  O  O  O  O  O  O  O  O
+5   O  O  O  O  O  O  O  O  O  O
+6   O  O  O  O  O  O  O  O  O  O
+7   O  O  O  O  O  O  O  O  O  O
+8   O  O  O  O  O  O  O  O  O  O
+9   O  O  O  O  O  O  O  O  O  O
+10  O  O  O  O  O  O  O  O  O  O
+
+How Many Seats Do You Want to Book (1-5): 2
+
+Booking Seat 1
+Enter Row : 2
+Enter Seat : 4
+Seat Booked Successfully.
+
+Booking Seat 2
+Enter Row : 2
+Enter Seat : 5
+Seat Booked Successfully.
+
+Total Seats : 2
+Price Per Seat : ₹200
+Total Amount : ₹400
+
+========== PAYMENT ==========
+1. Google Pay
+2. PhonePe
+3. Paytm
+
+Select Payment Method : 1
+
+Scan the QR Code
+Payment Successful? Yes
+
+Payment Completed Successfully.
+
+=========================================
+             MOVIE TICKET
+=========================================
+Ticket ID      : MOV1001
+Customer Name  : Deepu
+Mobile Number  : 9876543210
+Theatre        : PVR Cinemas
+Movie          : Jailer
+Show Time      : 5:00 PM
+Seats          : [R2-S4] [R2-S5]
+Total Seats    : 2
+Total Amount   : ₹400
+Booking Status : Confirmed
+=========================================
+        Enjoy Your Movie!
+=========================================
